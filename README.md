@@ -7,7 +7,7 @@
 ## TL;DR
 
 - **What:** Learn K short parametric wavelets and classify with their energies (no spectrogram needed).
-- **Why:** With very small training sets (~1%), GWL reaches ~0.80 acc / ~0.75 AUC in ~1 s/epoch on CPU; CNNs lag at this scale.  
+- **Why:** With very small training sets (<200 samples), GWL reaches ~0.80 acc / ~0.75 AUC in ~1 s/epoch on CPU; CNNs lag at this scale.  
   With more data (≥10–20%), CNNs win on accuracy but run ~5–15× slower/epoch even on CUDA.
 - **Where:** Embedded/CPU targets, rapid iteration, interpretable front-ends.
 
